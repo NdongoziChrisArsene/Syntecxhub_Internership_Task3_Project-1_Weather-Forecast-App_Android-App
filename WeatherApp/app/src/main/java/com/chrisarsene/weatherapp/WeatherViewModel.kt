@@ -11,7 +11,7 @@ class WeatherViewModel(private val repo: WeatherRepository) : ViewModel() {
     private val _state = MutableStateFlow<UiState>(UiState.Idle)
     val state: StateFlow<UiState> = _state
 
-    private val apiKey = "YOUR_API_KEY_HERE"
+    private val apiKey = BuildConfig.WEATHER_API_KEY
 
     fun search(city: String) {
         if (city.isBlank()) return
