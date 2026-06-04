@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorAccent">#FFB300</color>
+
+    <color name="bg_page">#EEF2FF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="card_weather">#1565C0</color>
+
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="text_hint">#9E9AA7</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+
+    <color name="error_bg">#FDECEA</color>
+    <color name="error_text">#C62828</color>
+</resources>

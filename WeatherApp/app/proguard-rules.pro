@@ -1,0 +1,2 @@
+-keep class com.chrisarsene.weatherapp.** { *; }
+-keep class com.google.gson.** { *; }
